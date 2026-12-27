@@ -1,2 +1,3 @@
-# KIRA-AI
-Kira AI is an AI-powered web application designed to provide intelligent assistance by analyzing user queries and generating relevant, accurate, and meaningful responses. 
+# Nyay khoj
+Nyay Khoj (न्याय खोज, "Justice Search") is an AI agent that helps users navigate Indian law by combining hybrid legal search with conversational guidance on applicable IPC and BNS sections.
+
